@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>readme</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="README_files/libs/clipboard/clipboard.min.js"></script>
+<script src="README_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="README_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="README_files/libs/quarto-html/popper.min.js"></script>
+<script src="README_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="README_files/libs/quarto-html/anchor.min.js"></script>
+<link href="README_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="README_files/libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="README_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="README_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="README_files/libs/bootstrap/bootstrap-138a6193a3bd40baf1e627da441a4734.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<p><a href="https://classroom.github.com/a/jEmP5upM"><img src="https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg" class="img-fluid" alt="Review Assignment Due Date"></a> # Final Project: [Identifying California counties for targeted HIV prevention services: A County-level Analysis of HIV Burden, PrEP Coverage, and Socioeconomic Vulnerability ]</p>
+<p>Identifying California counties for targeted HIV prevention services: A County-level Analysis of HIV burden, PrEP Coverage, and socioeconomic vulnerability” author: “Bao Duong and Jean Jacques Brou” date: “2026-06-25”</p>
+<section id="project-overview" class="level2">
+<h2 class="anchored" data-anchor-id="project-overview">🔍 Project Overview</h2>
+<p>[Pre-exposure prophylaxis (PrEP) utilization and early diagnosis are critical HIV prevention strategies. With limited resources, governmental agencies and local organizations may face challenges in allocating resources to populations in greatest need of HIV prevention services. Data-driven approaches can help inform targeted HIV interventions in communities with a high burden of HIV infections and low PrEP utilization. This project seeks to identify potential priority counties in California for targeted HIV prevention services by exploring county-level patterns of HIV burden, PrEP utilization, and socioeconomic vulnerability.</p>
+<p>By using a radar chart, bar chart and an interactive cloropleth dashboard to present insights, we focus on the following research questions:</p>
+<ol type="1">
+<li><p>Which county-level socioeconomic factors (e.g., percent living in poverty, education attainment, uninsured rate under 65 years old, and unemployment) are associated with higher HIV diagnosis rates in California?</p></li>
+<li><p>How do HIV diagnosis rates vary across California counties? Do counties with higher HIV diagnosis rates also have higher PrEP utilization?</p></li>
+<li><p>Do racial and ethnic disparities in HIV diagnosis rates exist across California counties?]</p></li>
+</ol>
+</section>
+<section id="final-write-up" class="level2">
+<h2 class="anchored" data-anchor-id="final-write-up">📊 Final Write-up</h2>
+</section>
+<section id="used-shinyassistant-for-dashboard-skeleton-using-prompt-create-an-shinyapp-skeleton-where-i-want-to-have-three-different-tabs-where-each-tab-is-the-below-sketches.-i-am-interested-in" class="level1">
+<h1># Used Shinyassistant for dashboard skeleton using prompt “Create an shinyapp skeleton where I want to have three different tabs where each tab is the below sketches. I am interested in</h1>
+</section>
+<section id="sketch-1-do-a-radar-chart-with-normalized-socioeconomic-variables-poverty-high-school-education-percent-uninsured-percent-and-unemployment-percent-and-hiv-diagnosis.-one-group-is-high-hiv-reates-and-the-other-group-is-low-hiv-rates-overlayed.-there-is-a-county-dropdown" class="level1">
+<h1>Sketch 1: Do a radar chart with normalized socioeconomic variables (poverty, high school education percent, uninsured percent, and unemployment percent and HIV diagnosis. One group is high hiv reates and the other group is low hiv rates overlayed. There is a county dropdown</h1>
+</section>
+<section id="for-the-radar-tab-add-boxes-at-the-top-that-show-the-percent-of-pvoerty-high-school-education-uninsured-and-unemploymenet" class="level1">
+<h1>For the radar tab, add boxes at the top that show the percent of pvoerty, high school education, uninsured, and unemploymenet</h1>
+</section>
+<section id="sketch-2-geographic-variation-in-hiv-diagnosis-rates-by-county-using-mainly-choropleth-maps-with-shape-file.-shading-will-be-done-by-diagnosis-rate-and-then-add-size-of-dot-to-show-prep-use" class="level1">
+<h1>Sketch 2: Geographic variation in HIV diagnosis rates by county using mainly choropleth maps with shape file. Shading will be done by diagnosis rate and then add size of dot to show PrEP use</h1>
+</section>
+<section id="sketch-3-grouped-bar-chart-showing-average-hiv-diagnosis-rates-among-different-racial-groups-where-there-is-a-county-dropdown" class="level1">
+<h1>Sketch 3: Grouped bar chart showing average HIV diagnosis rates among different racial groups where there is a county dropdown</h1>
+</section>
+<section id="ill-create-a-shiny-for-r-app-skeleton-with-three-tabs-for-your-hiv-data-visualization.-ill-structure-it-with-placeholder-data-and-logic-that-you-can-replace-with-your-actual-data." class="level1">
+<h1>I’ll create a Shiny for R app skeleton with three tabs for your HIV data visualization. I’ll structure it with placeholder data and logic that you can replace with your actual data.</h1>
+<p>The final write-up, including code and interpretation of the visualizations, is available here:</p>
+<section id="data" class="level2">
+<h2 class="anchored" data-anchor-id="data">Data</h2>
+<p>We use 2023 AIDSVu Data collected by state and local health departments, and de-duplicated and processed by the U.S. Centers for Disease Control and Prevention (CDC) to meet data quality standards for comparability and reliability. All 50 states, the District of Columbia (DC), and U.S. territories collect comparable confidential, name-based case reports of HIV infection and social determinants of health.</p>
+<p>We downloaded the Social Determinants of Health, County New Diagnoses, and County PrEP Data. We restricted our analysis to California, remove unnecessary variables and merged the three data by keys such: “year”, “geoid”, “state”, “state_abbreviation”, “county_name”. We downloaded 2023 California shape files and merged it to the clean data.</p>
+</section>
+<section id="interpretation" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation">Interpretation</h2>
+<p>Interactive Cloropleth map: Geographic variation in HIV diagnosis rates and PrEP use by county (California 2023)</p>
+<p>The interactive map examine geographic variation in new HIV diagnosis rates and PrEP use by county. We visualize HIV new diagnoses rate per 100,000 and represented county PrEP use rate per 100,000 with dots to show high or low PrEP use. Higher new hiv diagnoses rate are concentrated in larger counties in the south and middle of California. Counties with higher new hiv diagnoses rate have lower PrEP use rate compared to smaller counties with lower new hiv diagnosis rate. The interactive map shows that Kern county has highest new HIV diagnoses rate (29) compared to Imperial county with highest PrEp users rate and a lower new HIV diagnoses rate (18).</p>
+<p>Bar chart: New HIV Diagnosis Average rate by race/ethnicity (California 2023)</p>
+<p>This grouped bar chart shows the average of new HIV diagnosis rates per 100,000 among different racial groups in the State of California. The bar chart shows a higher average rate for black and Hispanic compared to white and other minorities.</p>
+<p>Counties bar chart also shows the different HIV diagnosis rates by race for each county. For most counties, Black groups experience much higher HIV diagnosis rates where it was about 3-4 times more than their White counterparts. Hispanic groups had twice as high diagnosis rates as their White Counterparts. For some counties, Multiple Races, and NH Pacific Islander<br>
+also were at least twice as high as their White counterparts. Asian groups had less HIV diagnosis rates than their White counterparts.</p>
+<p>[Click the shiny dashboard to view counties specific average] (https://bao-duong17.shinyapps.io/shiny-app/)</p>
+</section>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
+<p>We had to use 2023 as that was the most recent year available for AIDSVu for their HIV diagnosis, PrEP, and socioeconomic factors. A good amount of the data was suppressed due to cases being too low to share in a dataset or the state department requested to not share to AIDSVu. The dataset also shared rates for HIV diagnosis and PrEP, but the rates had a related rate stability variable that directed us to view the rate with caution due to cases being too low (for example, American Indian for many counties) and so we mutated the dataset to remove those low confidence values from the visualizations. We also did not have PrEP rate by race and so we were unable to make a stronger analysis to consider potential interplay of race to PrEP to HIV diagonosis. Finally, our chloropleth map analyzed by counties, but perhaps there was a better way to analyze rates and relationships more meaningfully by population hubs in California.</p>
+<p>👉 <a href="https://pubh6199-data-viz-with-r.github.io/hw6-YOUR-TEAM-NAME/"><strong>View the write-up website</strong></a></p>
+</section>
+<section id="repository-structure" class="level2">
+<h2 class="anchored" data-anchor-id="repository-structure">📂 Repository Structure</h2>
+<pre class="plaintext"><code>.
+├── _quarto.yml          # Quarto configuration file
+├── .gitignore           # Files to ignore in git
+├── data/                # Cleaned data files used in project
+├── .Rproj               # RStudio project file
+├── index.qmd            # Main Quarto file for final write-up
+├── scratch/             # Scratch files for exploratory analysis         
+├── shiny-app/           # Shiny app folder (if used)
+│   ├── app.R
+|   ├── www/             # Static files for Shiny app (CSS, JS, images)
+│   └── app-data/        # Data files for Shiny app
+├── docs/                # Rendered site (auto-generated)
+└── README.md            # This file</code></pre>
+</section>
+<section id="how-to-run-the-code" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-run-the-code">🛠 How to Run the Code</h2>
+<section id="to-render-the-write-up" class="level3">
+<h3 class="anchored" data-anchor-id="to-render-the-write-up">To render the write-up:</h3>
+<ol type="1">
+<li>Open the <code>.Rproj</code> file in RStudio.</li>
+<li>Open <code>index.qmd</code>.</li>
+<li>Click <strong>Render</strong>. The updated html will be saved in the <code>docs/</code> folder.</li>
+</ol>
+</section>
+<section id="to-run-the-shiny-app-if-applicable" class="level3">
+<h3 class="anchored" data-anchor-id="to-run-the-shiny-app-if-applicable">To run the Shiny app (if applicable):</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>shiny<span class="sc">::</span><span class="fu">runApp</span>(<span class="st">"shiny-app"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<blockquote class="blockquote">
+<p>⚠️ Make sure any necessary data files are in <code>shiny-app/app-data/</code>.</p>
+</blockquote>
+</section>
+</section>
+<section id="shiny-app-link" class="level2">
+<h2 class="anchored" data-anchor-id="shiny-app-link">🔗 Shiny App Link</h2>
+<p>If your project includes a Shiny app, you can access it here:</p>
+<p>👉 <a href="https://yourusername.shinyapps.io/your-app-name">https://yourusername.shinyapps.io/your-app-name</a></p>
+</section>
+<section id="packages-used" class="level2">
+<h2 class="anchored" data-anchor-id="packages-used">📦 Packages Used</h2>
+<ul>
+<li><code>tidyverse</code></li>
+<li><code>ggplot2</code></li>
+<li><code>quarto</code></li>
+<li><code>shiny</code> (if applicable)</li>
+</ul>
+</section>
+<section id="to-do-or-known-issues" class="level2">
+<h2 class="anchored" data-anchor-id="to-do-or-known-issues">✅ To-Do or Known Issues</h2>
+<p>[Optional section for you to note improvements or bugs.]</p>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
